@@ -4,7 +4,9 @@
 
 ## Screenshots
 
-<!-- add screenshot here -->
+| Light | Dark |
+| :---: | :---: |
+| ![Invoicely — light mode](screenshots/light.png) | ![Invoicely — dark mode](screenshots/dark.png) |
 
 ## Features
 
